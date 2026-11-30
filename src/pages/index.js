@@ -209,7 +209,7 @@ export default function Home({
                 <div class="section-about-1 tf-spacing-1">
                     <div class="tf-container">
 
-                        <div class="heading-section mb_20">
+                        <div class="heading-section">
                             <div class="row align-items-center">
                                 <div class="col-lg-6 d-grid gap_16">
                                     <div class="sub text-label text-uppercase split-text effect-up">About Anvka Healthcare</div>

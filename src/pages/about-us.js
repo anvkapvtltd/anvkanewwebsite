@@ -12,7 +12,7 @@ export default function Home() {
         slidesToShow: 4,
         slidesToScroll: 2,
         initialSlide: 0,
-        autoplay:1000,
+        autoplay: 1000,
         responsive: [
             {
                 breakpoint: 1024,
@@ -42,44 +42,44 @@ export default function Home() {
     };
 
 
-	return (
-		<>
-			<Head>
-				<title>Contact Us - ANVKA</title>
-				<meta name="description" content="For sending DICOM Data Online" />
-				<meta name="viewport" content="width=device-width, initial-scale=1" />
-				<link rel="icon" href="/favicon.ico" />
-				<link rel="stylesheet" type="text/css" charset="UTF-8" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
-				<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
-			</Head>
+    return (
+        <>
+            <Head>
+                <title>Contact Us - ANVKA</title>
+                <meta name="description" content="For sending DICOM Data Online" />
+                <meta name="viewport" content="width=device-width, initial-scale=1" />
+                <link rel="icon" href="/favicon.ico" />
+                <link rel="stylesheet" type="text/css" charset="UTF-8" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+                <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+            </Head>
 
             <div class="page-layout-v04">
-                    <div class="img-style">
-                        <img class="img-cover" width="1920" height="720" loading="eager" decoding="async" src="/assets/images/thumbs-portfolio.jpg" alt="page-title"/>
-                    </div>
-                    <div class="content">
-                        <div class="tf-container">
-                            {/* <ul class="tf-breadcrumb style-2 mb_16">
+                <div class="img-style">
+                    <img class="img-cover" width="1920" height="720" loading="eager" decoding="async" src="/assets/images/thumbs-portfolio.jpg" alt="page-title" />
+                </div>
+                <div class="content">
+                    <div class="tf-container">
+                        {/* <ul class="tf-breadcrumb style-2 mb_16">
                                 <li class="text-label text_white lh-16"><a href="/index.html"
                                         class="link text_white">HOME</a>
                                 </li>
                                 <li class="text_white text-label lh-16">About Us</li>
                             </ul> */}
-                            <h1 class="text_white newcolorx">About Us</h1>
-                        </div>
+                        <h1 class="text_white newcolorx">About Us</h1>
                     </div>
                 </div>
+            </div>
 
 
-                <div class="main-content">
-                   <div class="section-about tf-spacing-1">
+            <div class="main-content">
+                <div class="section-about tf-spacing-1">
 
                     <div class="tf-container">
-                            <div class="mb_48">
-                                <div class="row align-items">
+                        <div class="">
+                            <div class="row align-items">
 
-                                    <div class="col-sm-6 textjustfy">
-                                        <div className="shdwala">
+                                <div class="col-sm-6 textjustfy">
+                                    <div className="shdwala">
                                         <div class="heading-section style-default">
                                             <h2 class="title split-text effect-right">Who We Are</h2>
                                         </div>
@@ -98,7 +98,7 @@ export default function Home() {
                                         </p>
                                         <br></br>
                                         <p>
-                                           Over time, ANVKA has grown into a diverse collective of brands, each addressing a unique need while contributing to a shared vision. From healthcare innovation and medical technology to patient support, garments, wellness, and entrepreneurship, every initiative under ANVKA is designed to create a meaningful impact.
+                                            Over time, ANVKA has grown into a diverse collective of brands, each addressing a unique need while contributing to a shared vision. From healthcare innovation and medical technology to patient support, garments, wellness, and entrepreneurship, every initiative under ANVKA is designed to create a meaningful impact.
                                         </p>
 
                                         <a href="/contact-us" class="tf-btn btn-hover-animate-2 wow fadeInUp"
@@ -106,23 +106,23 @@ export default function Home() {
                                             <span>Get in Touch</span>
                                             <span></span>
                                         </a>
-                                        </div>
                                     </div>
-
-                                    <div class="col-sm-6 whowearex">
-                                        <div class="leftimage ">
-                                            {/* <img src="/assets/images/portfolio-item-2.jpg" alt="Lintex"/> */}
-                                        </div>
-                                    </div>
-
                                 </div>
+
+                                {/* <div class="col-sm-6 whowearex">
+                                    <div class="leftimage ">
+                                        <img src="/assets/images/portfolio-item-2.jpg" alt="Lintex"/>
+                                    </div>
+                                </div> */}
+
                             </div>
                         </div>
-
-
                     </div>
 
-                    {/* <div class="section-video">
+
+                </div>
+
+                {/* <div class="section-video">
                         <div class="wrap-infiniteslide">
                             <div class="infiniteslide " data-clone="2" data-style="left">
                                 <div class="marquee-item ">
@@ -164,34 +164,34 @@ export default function Home() {
                         </div>
                     </div> */}
 
-                    <div class="section-service-4 tf-spacing-1 sw-layout">
-                        <div class="tf-container">
-                            <div class="heading-section style-1 mb_40">
-                                <div class="row align-items-center">
-                                    <div class="col-lg-7 d-grid gap_10">
-                                        {/* <div class="sub text-label text-uppercase split-text effect-up">Our Brands
+                <div class="section-service-4 tf-spacing-1 sw-layout">
+                    <div class="tf-container">
+                        <div class="heading-section style-1 mb_40">
+                            <div class="row align-items-center">
+                                <div class="col-lg-7 d-grid gap_10">
+                                    {/* <div class="sub text-label text-uppercase split-text effect-up">Our Brands
                                         </div> */}
-                                        <h3 class="title split-text effect-blur-fade">Our Brands</h3>
-                                    </div>
-                                    {/* <div class="col-lg-5">
+                                    <h3 class="title split-text effect-blur-fade">Our Brands</h3>
+                                </div>
+                                {/* <div class="col-lg-5">
                                         <a href="/brands"
                                             class="tf-btn btn-hover-animate-2 ms-lg-auto wow fadeInRight">
                                             <span>All Brands</span>
                                             <span></span>
                                         </a>
                                     </div> */}
-                                </div>
                             </div>
-                            <div class="wow fadeInRight verticalbn" data-screen-xl="4" data-preview="3" data-tablet="3"
-                                data-mobile="1" data-mobile-sm="2" data-space-lg="10" data-space-md="10"
-                                data-space="10">
-                                <div class="swiper-wrapper1">
-                                    <Slider {...settings}>
+                        </div>
+                        <div class="wow fadeInRight verticalbn" data-screen-xl="4" data-preview="3" data-tablet="3"
+                            data-mobile="1" data-mobile-sm="2" data-space-lg="10" data-space-md="10"
+                            data-space="10">
+                            <div class="swiper-wrapper1">
+                                <Slider {...settings}>
                                     <div class="swiper-slide axg">
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="/assets/images/brands/Lintex.webp" alt="service"/>
+                                                    src="/assets/images/brands/Lintex.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/lintex/"
@@ -209,7 +209,7 @@ export default function Home() {
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="/assets/images/brands/MedicalImplant.webp" alt="service"/>
+                                                    src="/assets/images/brands/MedicalImplant.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/medical-implats"
@@ -227,7 +227,7 @@ export default function Home() {
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="assets/images/brands/Curewith3D.webp" alt="service"/>
+                                                    src="assets/images/brands/Curewith3D.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/curewith3d"
@@ -245,7 +245,7 @@ export default function Home() {
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="assets/images/brands/IndiaMD.webp" alt="service"/>
+                                                    src="assets/images/brands/IndiaMD.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/Indiamd"
@@ -263,7 +263,7 @@ export default function Home() {
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="assets/images/brands/CareTAB.webp" alt="service"/>
+                                                    src="assets/images/brands/CareTAB.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/caretab"
@@ -281,7 +281,7 @@ export default function Home() {
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="assets/images/brands/Akiechef.webp" alt="service"/>
+                                                    src="assets/images/brands/Akiechef.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/akiechef"
@@ -299,7 +299,7 @@ export default function Home() {
                                         <div class="service-item style-1">
                                             <div class="img-style">
                                                 <img width="345" height="460" loading="lazy" decoding="async"
-                                                    src="assets/images/brands/Tumble.webp" alt="service"/>
+                                                    src="assets/images/brands/Tumble.webp" alt="service" />
                                             </div>
                                             <div class="content">
                                                 <a href="/brands/tumble-salon"
@@ -313,18 +313,18 @@ export default function Home() {
                                         </div>
                                     </div>
 
-                                    </Slider>
-                                </div>
-                                <div
-                                    class="sw-dots style-3 sw-pagination-layout justify-content-center d-flex mt_24">
-                                </div>
+                                </Slider>
+                            </div>
+                            <div
+                                class="sw-dots style-3 sw-pagination-layout justify-content-center d-flex mt_24">
                             </div>
                         </div>
                     </div>
-
-
                 </div>
 
-		</>
-	);
+
+            </div>
+
+        </>
+    );
 }
