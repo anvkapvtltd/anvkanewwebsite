@@ -13,7 +13,7 @@ const team = [
     { name: "Mr. Yogesh Mittal", role: " CareTAB.ai", company: "CareTAB.ai", image: "/assets/images/team/yogesh-mittal2.jpeg" },
     { name: "Mr. Manvendra", role: " Medical Implants", company: "CareTAB.ai", image: "/assets/images/team/Manvendra2.jpeg" },
     { name: "Mr. Nishil Kumar", role: "Curewith3D", company: "Curewith3D", image: "/assets/images/team/nishil-kumar.webp" },
-    { name: "Mrs. Bhavana Malik", role: "IndiaMD", company: "Curewith3D", image: "/assets/images/team/bhavana-malik.webp" },
+    { name: "Mrs. Bhavana Malik", role: "IndiaMD", company: "Curewith3D", image: "/assets/images/team/bhavana-malik.jpeg" },
     { name: "Mr. Vimal Vijay", role: "AkieChef", company: "AkieChef", image: "/assets/images/team/vimal-vijay2.jpeg" },
     { name: "Ms. Surbhi Mehrotra", role: "Tumble Salon", company: "Tumble", image: "/assets/images/team/surbhi-mehrotra2.jpeg" },
     { name: "Mr. Jitendra Singh", role: "Admin & Liaisoning", company: "Tumble", image: "/assets/images/team/jitendra_singh2.jpeg" },

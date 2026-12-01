@@ -9,7 +9,7 @@ import Head from "next/head";
 import styles from "@/styles/CultureGallery.module.css";
 
 // Culture gallery photos — add / remove numbers here (c15, c16 are hidden)
-const galleryImages = [1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 17, 18, 20, 21, 22, 23, 24, 25]
+const galleryImages = [1, 2, 4, 5, 6, 7, 8, 9, 10, 12, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
     .map((n) => `/assets/images/culture/c${n}.webp`);
 
 export default function Home() {
